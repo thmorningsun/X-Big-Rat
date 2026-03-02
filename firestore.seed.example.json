@@ -1,0 +1,37 @@
+{
+  "modules": [
+    {
+      "id": "module-1",
+      "title": "Introduction to Web Development",
+      "description": "Learn the basics of HTML, CSS, and JavaScript.",
+      "totalLessons": 3
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-1",
+      "moduleId": "module-1",
+      "title": "Welcome Video",
+      "type": "video",
+      "mediaUrl": "https://example.com/video.mp4",
+      "orderIndex": 0
+    },
+    {
+      "id": "lesson-2",
+      "moduleId": "module-1",
+      "title": "HTML Basics PDF",
+      "type": "pdf",
+      "mediaUrl": "https://example.com/doc.pdf",
+      "orderIndex": 1
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-1",
+      "moduleId": "module-1",
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Text Markup Language", "High Tech Modern Language", "Home Tool Markup Language", "Hyperlink Text Markup Language"],
+      "correctAnswerIndex": 0
+    }
+  ]
+}

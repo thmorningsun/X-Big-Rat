@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Read-only for modules, lessons, quizzes
+    match /modules/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /lessons/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /quizzes/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    // User progress: allow read/write for single-user doc (no auth for simplicity)
+    match /userProgress/{docId} {
+      allow read, write: if true;
+    }
+  }
+}
